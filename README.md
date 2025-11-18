@@ -26,7 +26,7 @@ Android-приложение, разработанное в рамках сам�
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <url-репозитория>
+git clone https://github.com/DesBasito/SRS_First_mobile_app
 ```
 
 2. Откройте проект в Android Studio
